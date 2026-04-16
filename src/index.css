@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif, "Inter";
+  --font-mono: "Courier New", Courier, monospace, "Courier Prime";
+  
+  --color-neon-green: #39FF14;
+  --color-neon-pink: #FF00FF;
+  --color-bg-dark: #050505;
+  --color-card-dark: #111111;
+  --color-text-secondary: #888888;
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: #ffffff;
+  overflow: hidden;
+  font-family: var(--font-sans);
+}
+
+.grid-bg {
+  background-image: linear-gradient(#111 1px, transparent 1px), linear-gradient(90deg, #111 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.3;
+}
+
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
